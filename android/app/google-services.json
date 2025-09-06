@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "820696391396",
+    "project_id": "mafiastpz",
+    "storage_bucket": "mafiastpz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:820696391396:android:bb0a4b19b6968f954856f1",
+        "android_client_info": {
+          "package_name": "com.example.z"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbdNmzdl-vhcbSMFRQnTNfkxgJ_KBBRRQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
